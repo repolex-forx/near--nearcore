@@ -1,0 +1,8 @@
+{
+  "next_action": "ast",
+  "phase_completed": "parse",
+  "commit_sha": "89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92",
+  "ts": "2026-04-23T20:32:09Z",
+  "blobs_parsed": 244,
+  "blobs_skipped": 2
+}
