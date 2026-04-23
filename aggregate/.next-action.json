@@ -1,9 +1,8 @@
 {
-  "next_action": "combine",
-  "phase_completed": "enrich",
+  "next_action": "done",
+  "phase_completed": "combine",
   "commit_sha": "89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92",
-  "ts": "2026-04-23T21:20:08Z",
-  "call_sites": 14622,
-  "call_targets_resolved": 586,
-  "import_targets_resolved": 41
+  "ts": "2026-04-23T21:54:29Z",
+  "total_triples": 471763,
+  "manifest": "/home/runner/work/forx/forx/storage/manifest.json"
 }

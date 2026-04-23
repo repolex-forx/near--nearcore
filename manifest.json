@@ -253,7 +253,13 @@
         "blob/7bcd069e7be08cae4898198b21e8ee6017253fa4.nq.gz",
         "blob/d487c525dad65e3439573cf11fa79d291f792c47.nq.gz",
         "blob/a4b1c79286bd6aecf190b412dcdd274ad37112e0.nq.gz"
-      ]
+      ],
+      "ast": [
+        "aggregate/ast/89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92"
+      ],
+      "lsp": "aggregate/lsp/89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92.nq.gz",
+      "repolex": "aggregate/repolex/89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92",
+      "dep": "dep/89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92.nq.gz"
     }
   ],
   "commit": "commit/commit.nq.gz",
