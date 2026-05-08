@@ -1,0 +1,36 @@
+[2026-05-08T02:39:48Z] === ENRICH ITERATION 2 START | repo=near/nearcore sha=89762c7d ===
+[2026-05-08T02:39:48Z] [iter=2] PHASE START: enrich repo=near/nearcore sha=89762c7d runlog=/home/runner/work/forx/forx/storage/aggregate/lsp/logs/89762c7d-enrich-iter-002.log output=/home/runner/work/forx/forx/storage/aggregate/lsp/89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92.nq.gz
+[2026-05-08T02:39:57Z] [iter=2] Step 1: Loading AST into disk-backed store mem_mb=78 MB
+[2026-05-08T02:40:10Z] [iter=2] AST store loaded triples=1720591 load_secs=12 mem_mb=889 MB
+[2026-05-08T02:40:10Z] [iter=2] Step 2: Finding LSP targets mem_mb=889 MB
+[2026-05-08T02:40:13Z] [iter=2] LSP targets found call_sites=14622 imports=717 extends=35 implements=117 secs=3
+[2026-05-08T02:40:15Z] [iter=2] Step 2.7: Building position index (one-shot, shared across resolvers) mem_mb=889 MB
+[2026-05-08T02:40:25Z] [iter=2] Position index built positions=113101 nodes_with_types=137606 secs=10 mem_mb=889 MB
+[2026-05-08T02:40:25Z] [iter=2] Step 3: Starting LSP resolution mem_mb=889 MB already_completed_types=[] already_completed_files=0
+[2026-05-08T02:40:25Z] [iter=2] Resolving target type target_type=call_site count=14622
+[2026-05-08T02:40:40Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=0.9 files_done=0 resolved=0 errors=0 current=node/alphanet/src/lib.rs
+[2026-05-08T02:59:27Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=19.6 files_done=102 resolved=313 errors=1610 current=nearlib/protos.js
+[2026-05-08T03:04:06Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=24.3 files_done=103 resolved=363 errors=2013 current=nearlib/test/promise.test.js
+[2026-05-08T03:04:51Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=25.0 files_done=105 resolved=386 errors=2077 current=nearlib/test/integration.test.js
+[2026-05-08T03:05:37Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=25.8 files_done=106 resolved=392 errors=2142 current=nearlib/index.js
+[2026-05-08T03:06:09Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=26.3 files_done=108 resolved=401 errors=2189 current=nearlib/dev.js
+[2026-05-08T03:06:57Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=27.2 files_done=110 resolved=416 errors=2258 current=nearlib/near.js
+[2026-05-08T03:07:36Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=27.8 files_done=112 resolved=427 errors=2313 current=nearlib/test/unencrypted_file_system_keystore.test.js
+[2026-05-08T03:08:11Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=28.4 files_done=120 resolved=447 errors=2364 current=nearlib/test/test-utils.js
+[2026-05-08T03:08:56Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=29.1 files_done=126 resolved=456 errors=2425 current=tests/hello/assembly/model.near.ts
+[2026-05-08T03:09:51Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=30.1 files_done=127 resolved=457 errors=2505 current=tests/hello/assembly/main.near.ts
+[2026-05-08T03:11:21Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=31.5 files_done=128 resolved=458 errors=2631 current=pynear/src/near/pynear/lib.py
+[2026-05-08T03:12:16Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=32.5 files_done=129 resolved=477 errors=2707 current=pynear/tests/integration/test_cli.py
+[2026-05-08T03:13:38Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=33.8 files_done=131 resolved=495 errors=2824 current=pynear/src/near/pynear/test_utils/cli.py
+[2026-05-08T03:14:14Z] [iter=2] HEARTBEAT target_type=call_site elapsed_min=34.4 files_done=133 resolved=555 errors=2875 current=pynear/src/near/pynear/key_store.py
+[2026-05-08T03:14:38Z] [iter=2] Target type resolved target_type=call_site resolved=586 errors=2906 secs=2052 mem_mb=889 MB
+[2026-05-08T03:14:38Z] [iter=2] Resolving target type target_type=import_statement count=717
+[2026-05-08T03:14:50Z] [iter=2] HEARTBEAT target_type=import_statement elapsed_min=35.0 files_done=0 resolved=0 errors=0 current=core/nightshade/src/nightshade_task.rs
+[2026-05-08T03:14:54Z] [iter=2] Target type resolved target_type=import_statement resolved=41 errors=0 secs=16 mem_mb=889 MB
+[2026-05-08T03:14:54Z] [iter=2] Resolving target type target_type=extends_clause count=35
+[2026-05-08T03:14:57Z] [iter=2] Target type resolved target_type=extends_clause resolved=35 errors=0 secs=3 mem_mb=889 MB
+[2026-05-08T03:14:57Z] [iter=2] Resolving target type target_type=implements_clause count=117
+[2026-05-08T03:15:10Z] [iter=2] Target type resolved target_type=implements_clause resolved=0 errors=0 secs=13 mem_mb=889 MB
+[2026-05-08T03:15:31Z] [iter=2] Step 5: Writing final enrichment file triples=69706
+[2026-05-08T03:15:33Z] [iter=2] Enrichment file written path=/home/runner/work/forx/forx/storage/aggregate/lsp/89762c7d82ef2f6dfeb6cdc6b7d113d9df9c4c92.nq.gz size_kb=1450
+[2026-05-08T03:15:33Z] [iter=2] PHASE END: enrich elapsed_s=2144 elapsed_min=35.7 total_triples=69706
